@@ -1,0 +1,106 @@
+2026-04-08 13:44:56,403 - agent - INFO - vector_store.py96 - [¼ÓÔØÖªÊ¶¿â]T:\work_finding\agentÏîÄ¿\data\É¨µØ»úÆ÷ÈË100ÎÊ.pdf¼ÓÔØ³ÉÊ§°Ü£º`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "T:\work_finding\agentÏîÄ¿\rag\vector_store.py", line 76, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "T:\work_finding\agentÏîÄ¿\rag\vector_store.py", line 58, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "T:\work_finding\agentÏîÄ¿\utils\file_handler.py", line 45, in pdf_loader
+    return PyPDFLoader(filepath, passwd).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python311\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-04-08 13:45:01,887 - agent - INFO - vector_store.py93 - [¼ÓÔØÖªÊ¶¿â]T:\work_finding\agentÏîÄ¿\data\É¨µØ»úÆ÷ÈË100ÎÊ2.txtÄÚÈİ¼ÓÔØ³É¹¦
+2026-04-08 13:45:10,908 - agent - INFO - vector_store.py93 - [¼ÓÔØÖªÊ¶¿â]T:\work_finding\agentÏîÄ¿\data\É¨ÍÏÒ»Ìå»úÆ÷ÈË100ÎÊ.txtÄÚÈİ¼ÓÔØ³É¹¦
+2026-04-08 13:45:23,082 - agent - INFO - vector_store.py93 - [¼ÓÔØÖªÊ¶¿â]T:\work_finding\agentÏîÄ¿\data\¹ÊÕÏÅÅ³ı.txtÄÚÈİ¼ÓÔØ³É¹¦
+2026-04-08 13:45:29,758 - agent - INFO - vector_store.py93 - [¼ÓÔØÖªÊ¶¿â]T:\work_finding\agentÏîÄ¿\data\Î¬»¤±£Ñø.txtÄÚÈİ¼ÓÔØ³É¹¦
+2026-04-08 13:45:35,932 - agent - INFO - vector_store.py93 - [¼ÓÔØÖªÊ¶¿â]T:\work_finding\agentÏîÄ¿\data\Ñ¡¹ºÖ¸ÄÏ.txtÄÚÈİ¼ÓÔØ³É¹¦
+2026-04-08 19:04:21,405 - agent - INFO - middleware.py38 - [log_before_model]¼´½«µ÷ÓÃÄ£ĞÍ£¬´øÓĞ1ÌõÏûÏ¢¡£
+2026-04-08 19:04:21,407 - agent - DEBUG - middleware.py40 - [log_before_model]HumanMessage | É¨µØ»úÆ÷ÈËÔÚÎÒËùÔÚµØÇøµÄÆøÎÂÏÂÈçºÎ±£Ñø£¿
+2026-04-08 19:04:25,052 - agent - INFO - middleware.py17 - [tool monitor]Ö´ĞĞ¹¤¾ß£ºget_user_location
+2026-04-08 19:04:25,053 - agent - INFO - middleware.py18 - [tool monitor]´«Èë²ÎÊı£º{}
+2026-04-08 19:04:25,053 - agent - INFO - middleware.py22 - [tool monitor]¹¤¾ßget_user_locationµ÷ÓÃ³É¹¦
+2026-04-08 19:04:25,054 - agent - INFO - middleware.py38 - [log_before_model]¼´½«µ÷ÓÃÄ£ĞÍ£¬´øÓĞ3ÌõÏûÏ¢¡£
+2026-04-08 19:04:25,054 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | ËÕÖİ
+2026-04-08 19:04:28,008 - agent - INFO - middleware.py17 - [tool monitor]Ö´ĞĞ¹¤¾ß£ºget_weather
+2026-04-08 19:04:28,008 - agent - INFO - middleware.py18 - [tool monitor]´«Èë²ÎÊı£º{'city': 'ËÕÖİ'}
+2026-04-08 19:04:28,010 - agent - INFO - middleware.py22 - [tool monitor]¹¤¾ßget_weatherµ÷ÓÃ³É¹¦
+2026-04-08 19:04:28,011 - agent - INFO - middleware.py38 - [log_before_model]¼´½«µ÷ÓÃÄ£ĞÍ£¬´øÓĞ5ÌõÏûÏ¢¡£
+2026-04-08 19:04:28,011 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | ³ÇÊĞËÕÖİÌìÆøÎªÇçÌì£¬½µÓê¸ÅÂÊ¼«µÍ
+2026-04-08 19:04:32,506 - agent - INFO - middleware.py17 - [tool monitor]Ö´ĞĞ¹¤¾ß£ºrag_summarize
+2026-04-08 19:04:32,507 - agent - INFO - middleware.py18 - [tool monitor]´«Èë²ÎÊı£º{'query': 'É¨µØ»úÆ÷ÈËÔÚÇçÌì¸ÉÔï¸ßÎÂ»·¾³ÏÂÈçºÎ±£Ñø'}
+2026-04-08 19:04:34,937 - agent - INFO - middleware.py22 - [tool monitor]¹¤¾ßrag_summarizeµ÷ÓÃ³É¹¦
+2026-04-08 19:04:34,938 - agent - INFO - middleware.py38 - [log_before_model]¼´½«µ÷ÓÃÄ£ĞÍ£¬´øÓĞ7ÌõÏûÏ¢¡£
+2026-04-08 19:04:34,938 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | ²Î¿¼×ÊÁÏÖĞÎ´Ìá¼°É¨µØ»úÆ÷ÈËÔÚÇçÌì¸ÉÔï¸ßÎÂ»·¾³ÏÂµÄ¾ßÌå±£Ñø·½·¨¡£
+2026-04-08 20:48:51,125 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰1æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:48:51,126 - agent - DEBUG - middleware.py40 - [log_before_model]HumanMessage | åœ¨æˆ‘å½“å‰æ‰€åœ¨ä½ç½®çš„å¤©æ°”ä¸‹ï¼Œæœºå™¨äººå¦‚ä½•ä¿å…»
+2026-04-08 20:48:53,885 - agent - INFO - middleware.py17 - [tool monitor]æ‰§è¡Œå·¥å…·ï¼šget_user_location
+2026-04-08 20:48:53,886 - agent - INFO - middleware.py18 - [tool monitor]ä¼ å…¥å‚æ•°ï¼š{}
+2026-04-08 20:48:53,886 - agent - INFO - middleware.py22 - [tool monitor]å·¥å…·get_user_locationè°ƒç”¨æˆåŠŸ
+2026-04-08 20:48:53,887 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰3æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:48:53,888 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | è‹å·
+2026-04-08 20:48:56,535 - agent - INFO - middleware.py17 - [tool monitor]æ‰§è¡Œå·¥å…·ï¼šget_weather
+2026-04-08 20:48:56,535 - agent - INFO - middleware.py18 - [tool monitor]ä¼ å…¥å‚æ•°ï¼š{'city': 'è‹å·'}
+2026-04-08 20:48:56,537 - agent - INFO - middleware.py22 - [tool monitor]å·¥å…·get_weatherè°ƒç”¨æˆåŠŸ
+2026-04-08 20:48:56,539 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰5æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:48:56,540 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | åŸå¸‚è‹å·å¤©æ°”ä¸ºæ™´å¤©ï¼Œé™é›¨æ¦‚ç‡æä½
+2026-04-08 20:48:59,861 - agent - INFO - middleware.py17 - [tool monitor]æ‰§è¡Œå·¥å…·ï¼šrag_summarize
+2026-04-08 20:48:59,861 - agent - INFO - middleware.py18 - [tool monitor]ä¼ å…¥å‚æ•°ï¼š{'query': 'æ™´å¤©å¹²ç‡¥ç¯å¢ƒä¸‹æ‰«åœ°æœºå™¨äººä¿å…»å»ºè®®'}
+2026-04-08 20:49:03,600 - agent - INFO - middleware.py22 - [tool monitor]å·¥å…·rag_summarizeè°ƒç”¨æˆåŠŸ
+2026-04-08 20:49:03,601 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰7æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:49:03,602 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | åœ¨æ™´å¤©å¹²ç‡¥ç¯å¢ƒä¸‹ï¼Œå»ºè®®å®šæœŸæ¸…ç†æ‰«åœ°æœºå™¨äººçš„å°˜ç›’ã€æ»¤ç½‘å’Œè¾¹åˆ·ï¼Œé¿å…ç°å°˜å †ç§¯å½±å“æ€§èƒ½ï¼›åŒæ—¶æ£€æŸ¥æ»šåˆ·æ˜¯å¦ç¼ ç»•æ¯›å‘æˆ–æ‚ç‰©ï¼Œå¹¶ç¡®ä¿ä¼ æ„Ÿå™¨è¡¨é¢æ¸…æ´ï¼Œä»¥ç»´æŒæ­£å¸¸é¿éšœä¸å¯¼èˆªåŠŸèƒ½ã€‚
+2026-04-08 20:49:54,723 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰1æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:49:54,725 - agent - DEBUG - middleware.py40 - [log_before_model]HumanMessage | 123456
+2026-04-08 20:51:10,630 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰1æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:51:10,630 - agent - DEBUG - middleware.py40 - [log_before_model]HumanMessage | åœ¨æˆ‘å½“å‰æ‰€åœ¨ä½ç½®çš„å¤©æ°”ä¸‹ï¼Œæœºå™¨äººå¦‚ä½•ä¿å…»
+2026-04-08 20:51:12,894 - agent - INFO - middleware.py17 - [tool monitor]æ‰§è¡Œå·¥å…·ï¼šget_user_location
+2026-04-08 20:51:12,895 - agent - INFO - middleware.py18 - [tool monitor]ä¼ å…¥å‚æ•°ï¼š{}
+2026-04-08 20:51:12,895 - agent - INFO - middleware.py22 - [tool monitor]å·¥å…·get_user_locationè°ƒç”¨æˆåŠŸ
+2026-04-08 20:51:12,898 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰3æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:51:12,899 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | å—äº¬
+2026-04-08 20:51:15,827 - agent - INFO - middleware.py17 - [tool monitor]æ‰§è¡Œå·¥å…·ï¼šget_weather
+2026-04-08 20:51:15,828 - agent - INFO - middleware.py18 - [tool monitor]ä¼ å…¥å‚æ•°ï¼š{'city': 'å—äº¬'}
+2026-04-08 20:51:15,829 - agent - INFO - middleware.py22 - [tool monitor]å·¥å…·get_weatherè°ƒç”¨æˆåŠŸ
+2026-04-08 20:51:15,830 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰5æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:51:15,831 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | åŸå¸‚å—äº¬å¤©æ°”ä¸ºæ™´å¤©ï¼Œé™é›¨æ¦‚ç‡æä½
+2026-04-08 20:51:18,765 - agent - INFO - middleware.py17 - [tool monitor]æ‰§è¡Œå·¥å…·ï¼šrag_summarize
+2026-04-08 20:51:18,766 - agent - INFO - middleware.py18 - [tool monitor]ä¼ å…¥å‚æ•°ï¼š{'query': 'æ™´å¤©å¹²ç‡¥ç¯å¢ƒä¸‹æ‰«åœ°æœºå™¨äººä¿å…»æ–¹æ³•'}
+2026-04-08 20:51:22,945 - agent - INFO - middleware.py22 - [tool monitor]å·¥å…·rag_summarizeè°ƒç”¨æˆåŠŸ
+2026-04-08 20:51:22,947 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰7æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:51:22,947 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | åœ¨æ™´å¤©å¹²ç‡¥ç¯å¢ƒä¸‹ï¼Œåº”å®šæœŸæ¸…ç†æ‰«åœ°æœºå™¨äººçš„å°˜ç›’ã€æ»¤ç½‘å’Œæ»šåˆ·ï¼Œé¿å…ç°å°˜å †ç§¯å½±å“æ€§èƒ½ï¼›æ£€æŸ¥è¾¹åˆ·å’Œä¼ æ„Ÿå™¨æ˜¯å¦è¢«æ¯›å‘æˆ–æ‚ç‰©ç¼ ç»•ï¼›ä¿æŒå……ç”µåº§å‘¨å›´æ¸…æ´å¹²ç‡¥ï¼Œç¡®ä¿æ­£å¸¸å……ç”µï¼›å»ºè®®æ¯æœˆå¯¹ç”µæ± è¿›è¡Œä¸€æ¬¡å®Œå…¨å……æ”¾ç”µä»¥ç»´æŒç”µæ± å¥åº·ã€‚
+2026-04-08 20:54:27,427 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰1æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:54:27,428 - agent - DEBUG - middleware.py40 - [log_before_model]HumanMessage | å¸®æˆ‘ç”Ÿæˆæˆ‘çš„ä½¿ç”¨æŠ¥å‘Š
+2026-04-08 20:54:30,988 - agent - INFO - middleware.py17 - [tool monitor]æ‰§è¡Œå·¥å…·ï¼šget_user_id
+2026-04-08 20:54:30,988 - agent - INFO - middleware.py18 - [tool monitor]ä¼ å…¥å‚æ•°ï¼š{}
+2026-04-08 20:54:30,989 - agent - INFO - middleware.py22 - [tool monitor]å·¥å…·get_user_idè°ƒç”¨æˆåŠŸ
+2026-04-08 20:54:31,045 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰3æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:54:31,046 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | 1002
+2026-04-08 20:54:33,722 - agent - INFO - middleware.py17 - [tool monitor]æ‰§è¡Œå·¥å…·ï¼šget_current_month
+2026-04-08 20:54:33,723 - agent - INFO - middleware.py18 - [tool monitor]ä¼ å…¥å‚æ•°ï¼š{}
+2026-04-08 20:54:33,724 - agent - INFO - middleware.py22 - [tool monitor]å·¥å…·get_current_monthè°ƒç”¨æˆåŠŸ
+2026-04-08 20:54:33,814 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰5æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:54:33,814 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | 2025-01
+2026-04-08 20:54:36,444 - agent - INFO - middleware.py17 - [tool monitor]æ‰§è¡Œå·¥å…·ï¼šfill_context_for_report
+2026-04-08 20:54:36,444 - agent - INFO - middleware.py18 - [tool monitor]ä¼ å…¥å‚æ•°ï¼š{}
+2026-04-08 20:54:36,446 - agent - INFO - middleware.py22 - [tool monitor]å·¥å…·fill_context_for_reportè°ƒç”¨æˆåŠŸ
+2026-04-08 20:54:36,744 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰7æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:54:36,745 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | fill_context_for_reportå·²è°ƒç”¨
+2026-04-08 20:54:41,578 - agent - INFO - middleware.py17 - [tool monitor]æ‰§è¡Œå·¥å…·ï¼šfetch_external_data
+2026-04-08 20:54:41,578 - agent - INFO - middleware.py18 - [tool monitor]ä¼ å…¥å‚æ•°ï¼š{'user_id': '1002', 'month': '2025-01'}
+2026-04-08 20:54:41,591 - agent - INFO - middleware.py22 - [tool monitor]å·¥å…·fetch_external_dataè°ƒç”¨æˆåŠŸ
+2026-04-08 20:54:42,859 - agent - INFO - middleware.py38 - [log_before_model]å³å°†è°ƒç”¨æ¨¡å‹ï¼Œå¸¦æœ‰9æ¡æ¶ˆæ¯ã€‚
+2026-04-08 20:54:42,859 - agent - DEBUG - middleware.py40 - [log_before_model]ToolMessage | {"ç‰¹å¾": "70ã¡å…¬å¯“ | æƒ…ä¾£ | ç“·ç –", "æ•ˆç‡": "è¦†ç›–ç‡:88%\\né¿éšœå¤±è´¥:2æ¬¡/å‘¨ï¼ˆç”µçº¿ç¼ ç»•ï¼‰", "è€—æ": "è¾¹åˆ·ç£¨æŸ:ä¸­åº¦\\nå°˜ç›’æ¸…ç†:æ¯3å¤©", "å¯¹æ¯”": "æ‹–åœ°åŠŸèƒ½ä½¿ç”¨ç‡ä½äºåŒç±»30%"}
